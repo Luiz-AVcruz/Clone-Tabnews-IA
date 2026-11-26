@@ -1,0 +1,6 @@
+/.agents/
+/.codex/
+/.aws/
+/out/
+/build/
+/next-env.d.ts

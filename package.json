@@ -4,12 +4,31 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{js,jsx,mjs,cjs}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "!(*.js|*.jsx|*.mjs|*.cjs)": "prettier --write --ignore-unknown"
   },
   "dependencies": {
     "next": "16.2.12",
     "react": "19.3.1",
     "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.2.12",
+    "eslint-config-prettier": "10.1.8",
+    "husky": "9.1.7",
+    "lint-staged": "15.5.2",
+    "prettier": "3.10.1"
   }
 }
