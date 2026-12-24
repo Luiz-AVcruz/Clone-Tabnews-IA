@@ -50,3 +50,7 @@ test("GET /api/v1/status retorna a versão e as conexões do banco", async () =>
   expect(database.opened_connections).toBeGreaterThanOrEqual(4);
   expect(database.opened_connections).toBeLessThanOrEqual(maximo);
 });
+
+test("GET /api/v1/status responde à requisição", async () => {
+  await fetch(url);
+});
