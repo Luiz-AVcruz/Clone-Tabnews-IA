@@ -13,6 +13,8 @@ Abra http://localhost:3000. Para usar outra porta: `npm run dev -- --port 8000`.
 
 Para produção: `npm run build` e depois `npm start`.
 
+Execute `npm test` para gerar o build de produção e verificar com o Vitest se a página inicial retorna 200 e mostra "Em Construção" e se um endereço inexistente retorna 404. Os testes requerem Node.js 22 (a partir da 22.12), 24 ou 26 em diante.
+
 Para verificar o código com ESLint, execute `npm run lint`.
 
 Execute `npm run format` para formatar os arquivos ou `npm run format:check` para conferir a formatação.
